@@ -1,0 +1,13 @@
+{
+  "type": "module",
+  "scripts": {
+    "start": "node backend.js"
+  },
+  "dependencies": {
+    "@notionhq/client": "^5.9.0",
+    "dotenv": "^16.6.1",
+    "express": "^4.19.2",
+    "nodemailer": "^8.0.0",
+    "serpapi": "^2.2.1"
+  }
+}
